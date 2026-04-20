@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STYLEHUB - Products</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #222;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ===== SECTION ===== */
+.products-section {
+  padding: 50px 20px;
+}
+
+.products-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ===== GRID ===== */
+.product-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 260px));
+  gap: 25px;
+  justify-content: center;
+}
+
+/* ===== CARD ===== */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE FIX (NO FULL SCREEN EVER) ===== */
+.product-card img {
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ===== TEXT ===== */
+.product-card h3 {
+  margin: 8px 0;
+}
+
+.product-card p {
+  color: #e91e63;
+  font-weight: bold;
+}
+
+/* ===== BUTTON ===== */
+.add-to-cart {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg,#ff00cc,#3333ff);
+  color: #fff;
+  cursor: pointer;
+}
+
+.add-to-cart:disabled {
+  background: gray;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.site-footer{
+  background:#111;
+  color:#ccc;
+  font-family:Arial, sans-serif;
+}
+
+/* TOP */
+.footer-top{
+  display:flex;
+  justify-content:space-around;
+  padding:30px 20px;
+  flex-wrap:wrap;
+}
+
+.footer-top .info{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin:10px 0;
+}
+
+.footer-top span{
+  font-size:22px;
+  color:#ff5722;
+}
+
+/* LINE */
+.site-footer hr{
+  border:0;
+  height:1px;
+  background:#333;
+}
+
+/* CONTENT */
+.footer-content{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  padding:40px 20px;
+  gap:30px;
+}
+
+.footer-col h3{
+  color:#fff;
+  margin-bottom:15px;
+}
+
+.footer-col p{
+  line-height:1.6;
+}
+
+.logo{
+  color:#ff5722;
+}
+
+/* LINKS */
+.footer-col ul{
+  list-style:none;
+}
+
+.footer-col ul li{
+  margin:10px 0;
+}
+
+.footer-col ul li a{
+  color:#ccc;
+  text-decoration:none;
+}
+
+.footer-col ul li a:hover{
+  color:#ff5722;
+}
+
+/* SOCIAL */
+.social a{
+  display:inline-block;
+  margin-right:10px;
+  font-size:20px;
+  color:#fff;
+}
+
+/* SUBSCRIBE */
+.subscribe-box{
+  display:flex;
+  margin-top:10px;
+}
+
+.subscribe-box input{
+  flex:1;
+  padding:10px;
+  border:none;
+  outline:none;
+}
+
+.subscribe-box button{
+  background:#ff5722;
+  border:none;
+  padding:10px 15px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* BOTTOM */
+.footer-bottom{
+  text-align:center;
+  padding:15px;
+  background:#000;
+  font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar">
+  <h2>STYLEHUB</h2>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="products.html">PRODUCT</a></li>
+    <li><a href="cart.html">CART <span id="cart-count">0</span></a></li>
+    <Li><a href="contact.html">CONTACT</a></Li>
+  </ul>
+</nav>
+
+<!-- ===== T-SHIRTS ===== -->
+<section class="products-section">
+<h2>T-Shirts</h2>
+<div class="product-grid">
+
+<div class="product-card">
+<img src="arbaz11.jpg">
+<h3>T-Shirt</h3>
+<p>₹999</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arba1.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arb11.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arb1.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbaz 1.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbazz1.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbaz111.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbaz1111.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="aa1.jpeg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="aa11.jpeg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="1a.jpeg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="aaa1.jpeg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<!-- ===== SHIRTS (SINGLE PRODUCT – STILL PERFECT) ===== -->
+<section class="products-section">
+<h2>Shirts</h2>
+<div class="product-grid">
+
+<div class="product-card">
+<img src="arb2.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arbaz2.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arbaz22.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arbazz2.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arbazzz2.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arbazzzz2.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="arbazzzzz2.jpg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="a2.jpeg">
+<h3>Shirt</h3>
+<p>₹1299</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<!-- ===== JEANS ===== -->
+<section class="products-section">
+<h2>Jeans</h2>
+<div class="product-grid">
+
+<div class="product-card">
+<img src="ar33.jpg">
+<h3>Blue Jeans</h3>
+<p>₹2499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbaz3.jpg">
+<h3>Blue Jeans</h3>
+<p>₹2499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbazzzz3.jpg">
+<h3>Blue Jeans</h3>
+<p>₹2499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arb3.jpg">
+<h3>Blue Jeans</h3>
+<p>₹2499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="arbazz3.jpg">
+<h3>Blue Jeans</h3>
+<p>₹2499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+
+</div>
+</section>
+
+<!-- ===== SHOES ===== -->
+<section class="products-section">
+<h2>Shoes</h2>
+<div class="product-grid">
+
+<div class="product-card">
+<img src="s1.jpeg">
+<h3>Running Shoes</h3>
+<p>₹3499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="s2.jpeg">
+<h3>Running Shoes</h3>
+<p>₹3499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="s3.jpeg">
+<h3>Running Shoes</h3>
+<p>₹3499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="s4.jpeg">
+<h3>Running Shoes</h3>
+<p>₹3499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="s5.jpeg">
+<h3>Running Shoes</h3>
+<p>₹3499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="s6.jpeg">
+<h3>Running Shoes</h3>
+<p>₹3499</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<footer class="site-footer">
+
+  <!-- TOP INFO -->
+  <div class="footer-top">
+    <div class="info">
+      <span>📍</span>
+      <p><strong>Find us</strong><br>1010 Avenue, Dehradun,Uttarakhand.</p>
+    </div>
+    <div class="info">
+      <span>📞</span>
+      <p><strong>Call us</strong><br>9876543210</p>
+    </div>
+    <div class="info">
+      <span>✉️</span>
+      <p><strong>Mail us</strong><br>stylehub@gmail.com</p>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- MAIN FOOTER -->
+  <div class="footer-content">
+
+    <div class="footer-col">
+      <h2 class="logo">STYLEHUB</h2>
+      <p>
+        Trendy fashion at affordable prices.  
+        Style that speaks for you.
+      </p>
+
+      <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Subscribe</h3>
+      <p>Don’t miss our latest offers</p>
+      <div class="subscribe-box">
+        <input type="email" placeholder="Email Address">
+        <button>➤</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2025 STYLEHUB. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+
+<script>
+/* ===== CART JS ===== */
+let count = 0;
+const cartCount = document.getElementById("cart-count");
+
+document.querySelectorAll(".add-to-cart").forEach(btn => {
+  btn.onclick = () => {
+    count++;
+    cartCount.textContent = count;
+    btn.textContent = "Added";
+    btn.disabled = true;
+  };
+});
+</script>
+
+</body>
+</html>

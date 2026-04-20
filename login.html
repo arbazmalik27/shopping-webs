@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Glass Morphism Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+
+<div class="glass-container">
+  <h2>Login</h2>
+
+
+  <form onsubmit="return false;">
+
+    
+    <div class="input-group">
+  <input type="text" id="login-username" placeholder="Username" required>
+</div>
+
+<div class="input-group">
+  <input type="password" id="login-password" placeholder="Password" required>
+</div>
+
+    <div class="remember-forgot">
+      <label><input type="checkbox"> Remember me</label>
+      <a href="#">Forgot password?</a>
+    </div>
+
+  
+    <button type="button" class="login-btn" onclick="loginUser()">
+      Login
+    </button>
+
+    <div class="register-link">
+      <p>Don't have an account?
+        <a href="registration.html">Register</a>
+      </p>
+    </div>
+
+  </form>
+
+</div>
+
+
+<script>
+  function loginUser() {
+    let username = document.getElementById("login-username").value;
+    let password = document.getElementById("login-password").value;
+
+    let storedUser = localStorage.getItem("username");
+    let storedPass = localStorage.getItem("password");
+
+    if(username === storedUser && password === storedPass){
+      alert("Login Successful!");
+      
+    } else {
+      alert("Invalid Username or Password");
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - STYLEHUB</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h2 class="logo">STYLEHUB</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="products.html">PRODUCT</a></li>
+      <li><a href="cart.html">CART</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <main class="contact-page">
+    <h1>Contact Us</h1>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+
+  <!-- TOP INFO -->
+  <div class="footer-top">
+    <div class="info">
+      <span>📍</span>
+      <p><strong>Find us</strong><br>1010 Avenue,Dehradun,Uttarakhand.</p>
+    </div>
+    <div class="info">
+      <span>📞</span>
+      <p><strong>Call us</strong><br>9876543210</p>
+    </div>
+    <div class="info">
+      <span>✉️</span>
+      <p><strong>Mail us</strong><br>stylehub@gmail.com</p>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- MAIN FOOTER -->
+  <div class="footer-content">
+
+    <div class="footer-col">
+      <h2 class="logo">STYLEHUB</h2>
+      <p>
+        Trendy fashion at affordable prices.  
+        Style that speaks for you.
+      </p>
+
+      <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Subscribe</h3>
+      <p>Don’t miss our latest offers</p>
+      <div class="subscribe-box">
+        <input type="email" placeholder="Email Address">
+        <button>➤</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2025 STYLEHUB. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Message sent! (Demo)');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
